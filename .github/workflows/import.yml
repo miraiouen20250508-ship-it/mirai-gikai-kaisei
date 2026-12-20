@@ -18,7 +18,7 @@ jobs:
           test -d /tmp/extract/repo
           rm -rf .github/workflows/import-kaisei.yml
           cp -a /tmp/extract/repo/. ./
-          for f in .github/workflows/*.yml .github/workflows/*.yaml; do [ -e "$f" ] || continue; [ "$f" = ".github/workflows/import.yml" ] && continue; mv "$f" "$f.txt"; done
+          for f in .github/workflows/*.yml .github/workflows/*.yaml; do [ -e "$f" ] || continue; [ "$f" = ".github/workflows/import.yml" ] && continue; mv "$f" ".github/$(basename "$f").txt"; done
           rm -f kaisei-site.zip
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
