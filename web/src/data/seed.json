@@ -1,0 +1,1402 @@
+{
+ "fiscalYearLabel": "令和8年",
+ "yearOverview": "開成町議会は通年会期制で、3月・6月・9月・12月の定例会議と随時会議を開きます。令和8年は1月・2月の随時会議で補正予算と都市計画マスタープラン、3月定例会議で過去最大規模の一般会計当初予算85億3,000万円と水道料金改定、6月定例会議で財産取得と報告6件、9月定例会議で令和7年度決算認定8件と特別市制度反対の意見書、10月・11月随時会議で電子投票条例と補正予算、12月定例会議で物品堆積対策条例・企業立地促進条例を審議しました。陳情2件は委員会付託を経て委員会報告が行われています。9月以降の結果・賛否の詳細はギカイだよりで確認できていないため未確認と明記しています。",
+ "sessions": [
+  {
+   "id": "2026-01-extra1",
+   "name": "令和8年1月随時会議",
+   "type": "随時会議",
+   "startDate": "2026-01-21",
+   "endDate": "2026-01-21",
+   "status": "held",
+   "overview": "令和7年度一般会計補正予算（第6号、2億5,812万5千円追加で総額88億9,382万円）と給食事業特別会計補正予算、損害賠償の専決処分報告を審議。ギカイだよりNo.228では全員賛成で可決とされています。",
+   "bills": [
+    {
+     "id": "2026-01-extra1-1",
+     "number": "議案第1号",
+     "title": "令和7年度開成町一般会計補正予算（第6号）について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "全員賛成（議長は採決不参加。ギカイだよりNo.228）"
+    },
+    {
+     "id": "2026-01-extra1-2",
+     "number": "議案第2号",
+     "title": "令和7年度開成町給食事業特別会計補正予算（第2号）について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "全員賛成（議長は採決不参加。ギカイだよりNo.228）"
+    },
+    {
+     "id": "2026-01-extra1-3",
+     "number": "報告第1号",
+     "title": "専決処分の報告について（損害賠償の額を定めることについて）",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "全員賛成（議長は採決不参加。ギカイだよりNo.228）"
+    }
+   ],
+   "questions": [],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+    "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20260416131546886.pdf"
+   ]
+  },
+  {
+   "id": "2026-01-extra2",
+   "name": "令和8年1月第2回随時会議",
+   "type": "随時会議",
+   "startDate": "2026-01-23",
+   "endDate": "2026-01-23",
+   "status": "held",
+   "overview": "衆議院議員総選挙に伴う令和7年度一般会計補正予算（第7号、1,220万4千円追加で総額89億602万4千円）を審議。全員賛成で可決（ギカイだよりNo.228）。",
+   "bills": [
+    {
+     "id": "2026-01-extra2-1",
+     "number": "議案第3号",
+     "title": "令和7年度開成町一般会計補正予算（第7号）について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "全員賛成（議長は採決不参加。ギカイだよりNo.228）"
+    }
+   ],
+   "questions": [],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+    "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20260416131546886.pdf"
+   ]
+  },
+  {
+   "id": "2026-02-extra",
+   "name": "令和8年2月随時会議",
+   "type": "随時会議",
+   "startDate": "2026-02-20",
+   "endDate": "2026-02-20",
+   "status": "held",
+   "overview": "令和27年を目標年次とする開成町都市計画マスタープランの策定を審議し可決（ギカイだよりNo.228）。",
+   "bills": [
+    {
+     "id": "2026-02-extra-1",
+     "number": "議案第4号",
+     "title": "開成町都市計画マスタープランを策定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "全員賛成（議長は採決不参加。ギカイだよりNo.228）"
+    }
+   ],
+   "questions": [],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+    "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20260416131546886.pdf"
+   ]
+  },
+  {
+   "id": "2026-03-regular",
+   "name": "令和8年3月定例会議",
+   "type": "定例会議",
+   "startDate": "2026-03-03",
+   "endDate": "2026-03-12",
+   "status": "held",
+   "overview": "令和8年度当初予算が中心。一般会計85億3,000万円（前年度比3.5%増、過去最大規模）。水道料金改定、基金条例改正（こども子育て応援基金新設）、議会手続のオンライン化（会議規則・委員会条例改正）、保育公定価格の地域区分見直しを求める意見書などを審議。ギカイだよりNo.228では賛否が分かれた場合のみ星取表を掲載する方式で、掲載分は可決とされています。一般質問は7人・9項目（通告事項を掲載、答弁要旨はギカイだよりNo.228参照）。",
+   "bills": [
+    {
+     "id": "2026-03-regular-1",
+     "number": "選挙",
+     "title": "南足柄市山北町開成町一部事務組合議会議員の選挙",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-2",
+     "number": "発議第1号",
+     "title": "開成町議会会議規則の一部を改正する規則を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-3",
+     "number": "発議第2号",
+     "title": "開成町議会委員会条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-4",
+     "number": "議案第5号",
+     "title": "開成町職員の配偶者同行休業に関する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-5",
+     "number": "議案第6号",
+     "title": "開成町特定乳児等通園支援事業の運営に関する基準を定める条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-6",
+     "number": "議案第7号",
+     "title": "開成町国民健康保険税条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-7",
+     "number": "議案第8号",
+     "title": "開成町非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-8",
+     "number": "議案第9号",
+     "title": "開成町職員の給与に関する条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-9",
+     "number": "議案第10号",
+     "title": "開成町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-10",
+     "number": "議案第11号",
+     "title": "開成町消防団員等公務災害補償条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-11",
+     "number": "議案第12号",
+     "title": "開成町立幼稚園保育料等徴収条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-12",
+     "number": "議案第13号",
+     "title": "開成町町営水道事業条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）",
+     "summary": "町営水道事業の財政健全化のため水道料金を改定（ギカイだよりNo.228）。"
+    },
+    {
+     "id": "2026-03-regular-13",
+     "number": "議案第14号",
+     "title": "開成町介護保険条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-14",
+     "number": "議案第15号",
+     "title": "開成町子ども・子育て会議条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-15",
+     "number": "議案第16号",
+     "title": "開成町基金条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）",
+     "summary": "既設基金の一部廃止・目的改正と、こども子育て応援基金の新設（ギカイだよりNo.228）。"
+    },
+    {
+     "id": "2026-03-regular-16",
+     "number": "議案第17号",
+     "title": "開成町行政改革推進委員会条例を廃止する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-17",
+     "number": "議案第18号",
+     "title": "令和7年度開成町一般会計補正予算（第8号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-18",
+     "number": "議案第19号",
+     "title": "令和7年度開成町介護保険事業特別会計補正予算（第3号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-19",
+     "number": "議案第20号",
+     "title": "令和7年度開成町駅前通り線周辺地区土地区画整理事業特別会計補正予算（第3号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-20",
+     "number": "議案第21号",
+     "title": "町道路線の変更について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-21",
+     "number": "議案第22号",
+     "title": "町道路線の認定について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-22",
+     "number": "議案第23号",
+     "title": "令和8年度開成町一般会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）",
+     "summary": "一般会計85億3,000万円（過去最大規模）。町税33億6,911万6千円、地方交付税12億6,000万円を見込む（当初予算提案趣旨説明）。"
+    },
+    {
+     "id": "2026-03-regular-23",
+     "number": "議案第24号",
+     "title": "令和8年度開成町国民健康保険特別会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-24",
+     "number": "議案第25号",
+     "title": "令和8年度開成町介護保険事業特別会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-25",
+     "number": "議案第26号",
+     "title": "令和8年度開成町給食事業特別会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-26",
+     "number": "議案第27号",
+     "title": "令和8年度開成町後期高齢者医療事業特別会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-27",
+     "number": "議案第28号",
+     "title": "令和8年度開成町駅前通り線周辺地区土地区画整理事業特別会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-28",
+     "number": "議案第29号",
+     "title": "令和8年度開成町水道事業会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-29",
+     "number": "議案第30号",
+     "title": "令和8年度開成町下水道事業会計予算",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-30",
+     "number": "報告",
+     "title": "常任委員会所管事務調査の報告（教育民生常任委員会）",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    },
+    {
+     "id": "2026-03-regular-31",
+     "number": "発議第3号",
+     "title": "保育所等の公定価格における「地域区分」の見直しを求める意見書の提出について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.228に可決と掲載（賛否が分かれた場合のみ星取表掲載。議長は採決不参加）"
+    }
+   ],
+   "questions": [
+    {
+     "member": "山下純夫",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "町制施行70周年記念事業の成果と課題を問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+    },
+    {
+     "member": "星野洋一",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "駅前通り線周辺地区土地区画整理事業の今後の進め方について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+    },
+    {
+     "member": "井上慎司",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "新道路交通法施行に向けた町の取り組みについて問う／地域ポイント導入の可能性について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+    },
+    {
+     "member": "武井正広",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "山神町政における各種協定締結の成果と実効性について問う／役場庁舎1階町民プラザの更なる有効活用について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+    },
+    {
+     "member": "清水友紀",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "町北部「ふるさとゾーン」での暮らしに寄り添った施策を",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+    },
+    {
+     "member": "佐々木昇",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "通学時の安全・安心の確保策を問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+    },
+    {
+     "member": "前田せつよ",
+     "faction": "公明党",
+     "kind": "一般質問",
+     "topic": "下水道事業及び浄化槽について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+    }
+   ],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+    "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20260416131546886.pdf",
+    "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/428847-1-20260206113352_b69855310f2daa.pdf"
+   ]
+  },
+  {
+   "id": "2026-06-regular",
+   "name": "令和8年6月定例会議",
+   "type": "定例会議",
+   "startDate": "2026-06-19",
+   "endDate": "2026-06-21",
+   "status": "held",
+   "overview": "課設置条例改正、グリーンリサイクルセンター周辺用地と学校端末の財産取得、補正予算、繰越・専決処分の報告6件を審議。教育予算に関する陳情は委員会付託。日曜議会を含む一般質問は11人（山下議員は2日間で2項目）。答弁要旨はギカイだよりNo.229に掲載。",
+   "bills": [
+    {
+     "id": "2026-06-regular-1",
+     "number": "陳情第1号",
+     "title": "豊かな学びの実現にむけた教職員定数改善及び教育予算増額をはかるための2027年度政府予算に係る意見書採択の陳情",
+     "result": "委員会付託（10月随時会議で委員会報告）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/"
+    },
+    {
+     "id": "2026-06-regular-2",
+     "number": "諮問第1号",
+     "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+     "result": "異議なし",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-3",
+     "number": "議案第31号",
+     "title": "開成町消防団員等公務災害補償条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-4",
+     "number": "議案第32号",
+     "title": "開成町印鑑条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-5",
+     "number": "議案第33号",
+     "title": "開成町課設置条例の一部を改正する条例を制定することについて",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-6",
+     "number": "議案第34号",
+     "title": "財産の取得について（令和8年度開成町グリーンリサイクルセンター周辺事業用地等取得事業）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-7",
+     "number": "議案第35号",
+     "title": "財産の取得について（令和8年度開成町立学校校務・教務一元化端末等整備事業）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-8",
+     "number": "議案第36号",
+     "title": "令和8年度開成町一般会計補正予算（第1号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-9",
+     "number": "議案第37号",
+     "title": "令和8年度開成町水道事業会計補正予算（第1号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-10",
+     "number": "報告第2号",
+     "title": "繰越明許費繰越計算書の報告について",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-11",
+     "number": "報告第3号",
+     "title": "繰越計算書の報告について",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-12",
+     "number": "報告第4号",
+     "title": "専決処分の報告について（開成町国民健康保険税条例の一部を改正する条例を制定することについて）",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-13",
+     "number": "報告第5号",
+     "title": "専決処分の報告について（開成町税条例の一部を改正する条例を制定することについて）",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-14",
+     "number": "報告第6号",
+     "title": "専決処分の報告について（損害賠償の額を定めることについて）",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    },
+    {
+     "id": "2026-06-regular-15",
+     "number": "報告第7号",
+     "title": "開成町土地開発公社の経営状況について",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "vote": "ギカイだよりNo.229に可決・異議なしと掲載（議長は採決不参加）"
+    }
+   ],
+   "questions": [
+    {
+     "member": "山下純夫",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "高齢者の健康をサポートする町の体制を問う／今後の開発事業・地域住民の将来不安軽減のため、都市計画税を導入する考えは",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "井上慎司",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "持続可能な住宅政策と町営住宅の今後について",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "清水友紀",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "ホタル舞う水路と自然環境を未来へつなぐために",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "佐々木昇",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "子どものスポーツ環境整備策は",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "前田せつよ",
+     "faction": "公明党",
+     "kind": "一般質問",
+     "topic": "予防接種履歴の見える化で健康づくりを",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "寺野圭一郎",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "ごみ処理施設整備・運営事業に伴う町民の生活への影響は",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "石田史行",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "開成町行政課題別庁内ワーキンググループの活動状況等について",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "吉田敏郎",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "高齢者支援対策の更なる拡充を",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "星野洋一",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "町の特殊詐欺対策について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "武井正広",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "自転車利用ルールの明確化と通学路の登校安全確保について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    },
+    {
+     "member": "今西景子",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "飼う人も飼わない人も幸せな開成町へ ペット共生について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+    }
+   ],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+    "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20260722141418659.pdf",
+    "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441261-1-20260520170812_b6a0d6bec38a9b.pdf"
+   ]
+  },
+  {
+   "id": "2026-09-regular",
+   "name": "令和8年9月定例会議",
+   "type": "定例会議",
+   "startDate": "2026-09-04",
+   "endDate": "2026-09-11",
+   "status": "held",
+   "overview": "令和7年度決算認定8件、議員報酬条例改正、特別市制度の法制化に反対する意見書、補正予算7件などを審議。非核三原則に関する陳情は委員会付託。一般質問は6人・7項目（通告事項を掲載）。結果・賛否の詳細はギカイだよりNo.230の表で確認できていないため未確認として明記します。",
+   "bills": [
+    {
+     "id": "2026-09-regular-1",
+     "number": "陳情第2号",
+     "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情",
+     "result": "委員会付託（11月随時会議で委員会報告）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-2",
+     "number": "発議第4号",
+     "title": "特別市制度の法制化に反対する意見書について",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-3",
+     "number": "議案第38号",
+     "title": "開成町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-4",
+     "number": "議案第39号",
+     "title": "開成町廃棄物の処理及び清掃に関する条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-5",
+     "number": "議案第40号",
+     "title": "開成町税条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-6",
+     "number": "議案第41号",
+     "title": "開成町認可地縁団体印鑑条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-7",
+     "number": "議案第42号",
+     "title": "開成町議会議員及び開成町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-8",
+     "number": "議案第43号",
+     "title": "開成町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-9",
+     "number": "認定第1号",
+     "title": "決算認定について（一般会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-10",
+     "number": "認定第2号",
+     "title": "決算認定について（国民健康保険特別会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-11",
+     "number": "認定第3号",
+     "title": "決算認定について（介護保険事業特別会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-12",
+     "number": "認定第4号",
+     "title": "決算認定について（給食事業特別会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-13",
+     "number": "認定第5号",
+     "title": "決算認定について（後期高齢者医療事業特別会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-14",
+     "number": "認定第6号",
+     "title": "決算認定について（駅前通り線周辺地区土地区画整理事業特別会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-15",
+     "number": "認定第7号",
+     "title": "決算認定について（水道事業会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-16",
+     "number": "認定第8号",
+     "title": "決算認定について（下水道事業会計）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-17",
+     "number": "議案第44号",
+     "title": "令和8年度開成町一般会計補正予算（第2号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-18",
+     "number": "議案第45号",
+     "title": "令和8年度開成町国民健康保険特別会計補正予算（第1号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-19",
+     "number": "議案第46号",
+     "title": "令和8年度開成町介護保険事業特別会計補正予算（第1号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-20",
+     "number": "議案第47号",
+     "title": "令和8年度開成町給食事業特別会計補正予算（第1号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-21",
+     "number": "議案第48号",
+     "title": "令和8年度開成町後期高齢者医療事業特別会計補正予算（第1号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-22",
+     "number": "議案第49号",
+     "title": "令和8年度開成町駅前通り線周辺地区土地区画整理事業特別会計補正予算（第1号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-23",
+     "number": "議案第50号",
+     "title": "令和8年度開成町水道事業会計補正予算（第2号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-24",
+     "number": "報告第8号",
+     "title": "健全化判断比率及び資金不足比率の報告について",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-25",
+     "number": "報告",
+     "title": "常任委員会所管事務調査の報告（総務経済常任委員会）",
+     "result": "報告",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-09-regular-26",
+     "number": "議員派遣",
+     "title": "議員派遣の件",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    }
+   ],
+   "questions": [
+    {
+     "member": "佐々木昇",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "部活動地域展開の現状と今後の方策を問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/445708-1-20260807101319_b6a75312fbbdb6.pdf"
+    },
+    {
+     "member": "井上慎司",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "中部・北部エリアの将来像と持続可能なまちづくりについて",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/445708-1-20260807101319_b6a75312fbbdb6.pdf"
+    },
+    {
+     "member": "山下純夫",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "有償ボランティアの活動の活性化策を問う／本町のブランディング戦略の現在地について",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/445708-1-20260807101319_b6a75312fbbdb6.pdf"
+    },
+    {
+     "member": "前田せつよ",
+     "faction": "公明党",
+     "kind": "一般質問",
+     "topic": "高齢者福祉・介護福祉の施策を問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/445708-1-20260807101319_b6a75312fbbdb6.pdf"
+    },
+    {
+     "member": "清水友紀",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "人と企業を惹きつけ、さらに成長する町へ",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/445708-1-20260807101319_b6a75312fbbdb6.pdf"
+    },
+    {
+     "member": "武井正広",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "人口増を支える持続可能な行政経営と人材活性化について",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/445708-1-20260807101319_b6a75312fbbdb6.pdf"
+    }
+   ],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+    "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/445708-1-20260807101319_b6a75312fbbdb6.pdf"
+   ]
+  },
+  {
+   "id": "2026-10-extra",
+   "name": "令和8年10月随時会議",
+   "type": "随時会議",
+   "startDate": "2026-10-20",
+   "endDate": "2026-10-20",
+   "status": "held",
+   "overview": "教育予算に関する陳情の委員会報告、電磁的記録式投票機（電子投票）条例、一般会計補正予算を審議。結果・賛否はギカイだより未発行のため未確認です。",
+   "bills": [
+    {
+     "id": "2026-10-extra-1",
+     "number": "陳情第1号",
+     "title": "豊かな学びの実現にむけた教職員定数改善及び教育予算増額をはかるための2027年度政府予算に係る意見書採択の陳情［委員会報告］",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-10-extra-2",
+     "number": "議案第51号",
+     "title": "開成町の議会の議員及び長の選挙における電磁的記録式投票機を用いて行う投票に関する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-10-extra-3",
+     "number": "議案第52号",
+     "title": "令和8年度開成町一般会計補正予算（第3号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    }
+   ],
+   "questions": [],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/"
+   ]
+  },
+  {
+   "id": "2026-11-extra",
+   "name": "令和8年11月随時会議",
+   "type": "随時会議",
+   "startDate": "2026-11-19",
+   "endDate": "2026-11-19",
+   "status": "held",
+   "overview": "非核三原則に関する陳情の委員会報告、職員給与条例改正と各会計補正予算6件を審議。結果・賛否はギカイだより未発行のため未確認です。",
+   "bills": [
+    {
+     "id": "2026-11-extra-1",
+     "number": "陳情第2号",
+     "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情書［委員会報告］",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-11-extra-2",
+     "number": "議案第53号",
+     "title": "開成町職員の給与に関する条例等の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-11-extra-3",
+     "number": "議案第54号",
+     "title": "令和8年度開成町一般会計補正予算（第4号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-11-extra-4",
+     "number": "議案第55号",
+     "title": "令和8年度開成町国民健康保険特別会計補正予算（第2号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-11-extra-5",
+     "number": "議案第56号",
+     "title": "令和8年度開成町介護保険事業特別会計補正予算（第2号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-11-extra-6",
+     "number": "議案第57号",
+     "title": "令和8年度開成町駅前通り線周辺地区土地区画整理事業特別会計補正予算（第2号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-11-extra-7",
+     "number": "議案第58号",
+     "title": "令和8年度開成町水道事業会計補正予算（第3号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-11-extra-8",
+     "number": "議案第59号",
+     "title": "令和8年度開成町下水道事業会計補正予算（第1号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    }
+   ],
+   "questions": [],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/"
+   ]
+  },
+  {
+   "id": "2026-12-regular",
+   "name": "令和8年12月定例会議",
+   "type": "定例会議",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-08",
+   "status": "held",
+   "overview": "物品堆積（いわゆるごみ屋敷）対策条例と企業立地促進条例の制定、保育関係基準条例の改正、福祉会館の指定管理者指定などを審議し12月8日に全日程終了。一般質問は10人・11項目（通告事項を掲載、答弁要旨は次号ギカイだより待ち）。結果・賛否は未確認です。",
+   "bills": [
+    {
+     "id": "2026-12-regular-1",
+     "number": "選挙",
+     "title": "南足柄市外二ケ町組合議会議員の選挙",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-2",
+     "number": "選挙",
+     "title": "南足柄市外四ケ市町組合議会議員の選挙",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-3",
+     "number": "発議第5号",
+     "title": "開成町議会の個人情報の保護に関する条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-4",
+     "number": "同意第1号",
+     "title": "教育委員会委員の任命について",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-5",
+     "number": "議案第60号",
+     "title": "開成町建物等における物品の堆積による不良な状態の解消及び発生防止のための支援及び措置に関する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-6",
+     "number": "議案第61号",
+     "title": "開成町企業の立地促進等に関する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-7",
+     "number": "議案第62号",
+     "title": "開成町国民健康保険条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-8",
+     "number": "議案第63号",
+     "title": "開成水辺スポーツ公園の設置及び管理に関する条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-9",
+     "number": "議案第64号",
+     "title": "開成町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-10",
+     "number": "議案第65号",
+     "title": "開成町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-11",
+     "number": "議案第66号",
+     "title": "開成町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例を制定することについて",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-12",
+     "number": "議案第67号",
+     "title": "令和8年度開成町一般会計補正予算（第5号）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    },
+    {
+     "id": "2026-12-regular-13",
+     "number": "議案第68号",
+     "title": "指定管理者の指定について（開成町福祉会館）",
+     "result": "審議結果ページ掲載（詳細未確認）",
+     "detailStatus": "pending",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+     "summary": "審議結果は公式「議会日程・審議結果」ページに掲載されていますが、結果・賛否の詳細はギカイだより未発行のため未確認です（推測で記載しません）。"
+    }
+   ],
+   "questions": [
+    {
+     "member": "佐々木昇",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "ふるさとゾーンの振興策は",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "寺野圭一郎",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "人口増加時代における持続可能な農業振興について",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "清水友紀",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "住み慣れた地域で安心して暮らせる医療体制と福祉の充実を",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "吉田敏郎",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "高齢者が安心して暮らせるまちづくりについて問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "前田せつよ",
+     "faction": "公明党",
+     "kind": "一般質問",
+     "topic": "読書環境の整備及び充実について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "石田史行",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "本町の子どもたちの教育環境の充実について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "星野洋一",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "本町の情報漏えい防止対策の強化について問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "井上慎司",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "生涯学習の充実による地域人材の活用と社会参加の推進について／多様な家族のあり方を尊重するまちづくりについて",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "山下純夫",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "福祉活動への住民参加の促進策を問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    },
+    {
+     "member": "武井正広",
+     "faction": "無所属",
+     "kind": "一般質問",
+     "topic": "町長1期目の総括と2期目へ向けた決意を問う",
+     "sourceUrl": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+    }
+   ],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/",
+    "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/451797-1-20261110095305_b6af26af139b90.pdf"
+   ]
+  },
+  {
+   "id": "2027-03-regular",
+   "name": "令和9年3月定例会議（開催予定）",
+   "type": "定例会議",
+   "startDate": "2027-03-01",
+   "endDate": "2027-03-31",
+   "status": "upcoming",
+   "overview": "開催予定としてのみ掲載し、資料は入れていません。",
+   "bills": [],
+   "questions": [],
+   "sourceUrls": [
+    "https://kaiseigikai.kanagawa.jp/schedule-and-results/"
+   ]
+  }
+ ],
+ "members": [
+  {
+   "name": "山本研一",
+   "faction": "無所属",
+   "role": "議長"
+  },
+  {
+   "name": "星野洋一",
+   "faction": "無所属",
+   "role": "副議長"
+  },
+  {
+   "name": "清水友紀",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "吉田敏郎",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "石田史行",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "井上慎司",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "武井正広",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "今西景子",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "寺野圭一郎",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "佐々木昇",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "山下純夫",
+   "faction": "無所属",
+   "role": "議員"
+  },
+  {
+   "name": "前田せつよ",
+   "faction": "公明党",
+   "role": "議員"
+  }
+ ],
+ "memberNote": "定数12人・現員12人（欠員なし）。議長・山本研一、副議長・星野洋一（令和7年5月8日現在の正副議長・委員会名簿）。会派の公表は確認できず、所属政党（前田せつよ議員は公明党、他は無所属）で表示しています。任期は令和5年5月1日からとみられますが、公式資料で未確認です。",
+ "sources": [
+  {
+   "label": "開成町議会 公式サイト",
+   "url": "https://kaiseigikai.kanagawa.jp/"
+  },
+  {
+   "label": "令和8年 議会日程・審議結果",
+   "url": "https://kaiseigikai.kanagawa.jp/schedule-and-results/"
+  },
+  {
+   "label": "ギカイだよりNo.228（令和8年5月）",
+   "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20260416131546886.pdf"
+  },
+  {
+   "label": "ギカイだよりNo.229（令和8年8月）",
+   "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20260722141418659.pdf"
+  },
+  {
+   "label": "ギカイだより一覧",
+   "url": "https://kaiseigikai.kanagawa.jp/newsletters/"
+  }
+ ]
+}
